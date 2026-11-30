@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modne Bluzki - elegancka</title>
+    <link rel="stylesheet" href="../styl.css">
+</head>
+<body>
+    <!--logo po lewej stronie, logo w h1 text, po najechaniuu powiekrza sie i przechodzi jakis kolor, animacja w css.
+    mail telefon. menu po najechaniu leelemnt od spodem pojawai sie rozsuwaj ąca sie kreska
+    baner daj jakis, obrazek zostaje. przycisk na banerze podnosi sie delikatnie i zmienia kolor na ciemniejszy, przenosi do sekcji nizej
+    nowosc- 3 karty naglowek st2, na kartach naglowek st4, przyciski dzialaja tak aja kan a banerze.
+    nacisniecie przycisku otiera karte produktu, rozmair pojawaia sie na gurze., przycisk dodaj do koszyka nic nie robi.
+    pod zdjeciem wybieramy kolor i zmienia ono zdjęcie-->
+    <header>
+        <h1><strong><i>Moda</i> <br><span>Damska</span></strong></h1>
+        <div class="kontakt">
+            <span>**kontakt@modnebluzki.pl**</span>
+            <span>**+48 123 456 789**</span>
+        </div>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="../index.html">Kolekcja</a></li>
+            <li><a href="../kontakt.html">Kontakt</a></li>
+        </ul>
+    </nav>
+    <main>
+        <div id="main_produkt">
+            <div class="leftside">
+                <div class="wybrany_rozmiar">
+                    <p>Wybrany rozmiar: <span>S</span></p>
+                </div>
+                <div class="obraz">
+                    <img src="bialy.png" alt="">
+                </div>
+                <div class="bottom_color_selection">
+                    <h4>Kolor</h4>
+                    <input type="radio" name="kolor" class="kolor_class" id="kolor_czerwony" value="czerwony">
+                    <input type="radio" name="kolor" class="kolor_class" id="kolor_niebieski" value="niebieski">
+                    <input type="radio" name="kolor" class="kolor_class" id="kolor_bialy" value="bialy" checked>
+                    
+                </div>
+            </div>
+            
+            <div class="rightside">
+                <div class="nazwa_cena">
+                    <h4>Bluzka classic fit</h4>
+                    <p class="cena">89.99 PLN</p>
+                </div>
+                <h4>Opis produktu</h4>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quam earum voluptates iure fuga corporis fugit sequi nisi! Eius dolorum temporibus eligendi? Officia quas autem, iusto consequatur quaerat modi facilis mollitia?</p>
+                <h4>rozmiar</h4>
+                <button class="rozmiar selected_rozmiar" value="S">S</button>
+                <button class="rozmiar unselected_rozmiar" value="M">M</button>
+                <button class="rozmiar unselected_rozmiar" value="L">L</button>
+                <button class="rozmiar unselected_rozmiar" value="XL">XL</button>
+                <h4>Tabela romiarów</h4>
+                <table>
+                    <tr>
+                        <th>Rozmiar</th>
+                        <th>Obwód klatki (cm)</th>
+                        <th>Długość (cm)</th>
+                    </tr>
+                    <tr>
+                        <td>S</td>
+                        <td>84 - 88</td>
+                        <td>60</td>
+                    </tr>
+                    <tr>
+                        <td>M</td>
+                        <td>89 - 93</td>
+                        <td>62</td>
+                    </tr>
+                    <tr>
+                        <td>L</td>
+                        <td>94 - 98</td>
+                        <td>64</td>
+                    </tr>
+                    <tr>
+                        <td>XL</td>
+                        <td>99 - 103</td>
+                        <td>66</td>
+                    </tr>
+                </table>
+                <button class="normalny">DODAJ DO KOSZYKA</button>
+            </div>
+            
+        </div>
+        
+    </main>
+    <footer>
+        <p>&copy; 2025 Modne Bluzki. Wszystkie prawa zastrzeżone</p>
+    </footer>
+    <script src="../script.js"></script>
+</body>
+</html>
