@@ -428,7 +428,24 @@ footer{
                 width: 300px;
             }
             /*ponizej jesdt kod specyficzny dla produktow*/
-
+            .obraz>img{
+                width: 300px;
+            }
+            .wybrany_rozmiar{
+                width: 300px;
+            }
+            .bottom_color_selection{
+                width: 300px;
+            }
+            .bottom_color_selection{
+                width: 300px;
+            }
+            .bottom_color_selection>h4::after, .rightside>h4::after{
+                width: 300px;
+            }
+            .rightside>p{
+                max-width: 300px;
+            }
         }
 
     }
